@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+}
+#nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 1vw 89VW;
+    position: fixed;
+    gap: 0.3VW;
+}
+#nav h3{
+    font-size: 1.4vw;
+    background-color: black;
+    color: white;
+    font-weight: 500;
+    border-radius: 5VW;
+    padding: 0.35VW 0.9VW;
+}
+    
+#intro{
+    width: 100%;
+    height: 30%;
+    padding: 2.5VW 3VW;
+}
+#intro h1{
+    font-size: 7VW;
+    line-height: 6VW;   
+}
+#place{
+    margin-top: -0.2VW;
+    display: flex;
+    justify-content: space-between ;
+    width: 100%;
+    padding: 0 3.7vw;
+    font-weight: 500;
+    font-size: 1vw;
+}
+#image{
+    margin-top: 1vw;
+    width: 100%;
+    height: 92%;
+    background-image: url(1763710076359.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+#btm{
+    width: 90%;
+    height: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 0.2vw solid black;
+    margin: 0.5vw 5vw;
+    
+}
+#about{
+    font-size: 1.8vw;
+    border-right: 0.2vw solid black;
+    width: 80%;
+}
+#me{
+    font-size: 1.2vw;
+    width: 40%; 
+    height: 70%;
+    padding-left: 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.icon{
+    font-size: 2vw;
+    display: flex;
+    justify-content: space-between;
+    width: 8vw;
+}
+#btm2{
+    width: 90%;
+    margin: 3vw 5vw;
+    display: flex;
+}
+.rib{
+    width: 27vw;
+    height: 20vw;
+    display: flex;
+    padding: 1vw 2vw 0 0vw;
+    justify-content: space-between;
+    border-right: 0.2vw solid black;
+}
+.rib h2,.rib i{
+    font-size: 1.4vw;
+}
+#main2{
+    width: 60vw;
+    margin:  1vw 2vw;
+}
+.work,.wo{
+    display: flex;
+}
+#wo1,#wo2,#wo3,#wo4{
+    width: 47vw;
+    height: 8vw;
+}
+.wo{
+    margin-top: 1vw;
+    padding-top: 1vw;
+    border-top: 0.2vw solid black;
+}
+#wo1,#wo3{
+    border-right: 0.2vw solid black;
+    padding-right: 1vw;
+}
+#wo2,#wo4{
+    padding-left: 1vw;
+}
+#btm3{
+    font-size: 3.5vw;
+    border-top: 0.2vw solid black;
+    padding-left: 2vw;
+    margin-left: 2.4vw;
+    width: 95%;
+    
+}
+@media (max-width:600px) {
+    #nav{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 1vw 70vw;
+        position: fixed;
+        gap: 1VW;
+    }
+    #nav h3{
+        font-size: 4.7vw;
+        background-color: black;
+        color: white;
+        font-weight: 500;
+        border-radius: 5VW;
+        padding: 1.5VW 3VW;
+    }   
+    #intro{
+        width: 100%;
+        height: 30%;
+        padding: 15VW 6VW;
+    }
+    #intro h1{
+        font-size: 12VW;
+        line-height: 10VW;   
+    }
+    #place{
+        display: flex;
+        justify-content: space-between ;
+        margin-top: -12vw;
+        width: 100%;
+        padding: 0 7vw;
+        font-weight: 500;
+        font-size: 3.4vw;
+    }
+    #image{
+        margin-top: 5vw;
+        width: 100%;
+        height: 65%;
+        background-image: url(1763710076359.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top;
+    }
+    #btm{
+        width: 95%;
+        height: 23%;
+        display: flex;
+        justify-content: center;
+        border-bottom: 0.5vw solid black;
+        margin: 2vw 2.5vw;
+    }
+    #about{
+        padding-right: 1vw;
+        height: 30vw;
+        width: 130vw;
+        font-size: 2.8vw;
+        border-right: 0.5vw solid black;
+    }
+    #me{
+        font-size: 2.8vw;
+        height: 63%;
+        display: flex;
+        padding-left: 3vw;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .icon{
+        font-size: 5vw;
+        display: flex;
+        justify-content: space-between;
+        width: 19vw;
+    }
+    #btm2{
+        width: 95%;
+        margin: 5vw 2.5vw;
+        flex-wrap: wrap;
+    }
+    .rib{
+        border-right: none;
+        border-bottom: 0.5vw solid black;
+        width: 100%;
+        height: 50vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 1vw 5vw 5vw ;
+
+
+    }
+    .rib h2,.rib i{
+        font-size: 7vw;
+    }
+    #main2{
+        width: 95%;
+        margin:  5vw 2.5vw;
+    }
+    .work,.wo{
+        display: flex;
+        flex-direction: column;
+    }
+    #wo1,#wo2,#wo3,#wo4{
+        width: 94%;
+        height: 45vw;
+        padding: 1vw 3vw;
+        border-bottom: 0.5vw solid black;
+        margin-left: 3vw;
+    }
+    .wo,#wo4{
+        border: none;
+        border-bottom: none;
+    }
+    #wo1,#wo3{
+        border-right: none;
+    }
+    #btm3{
+        font-size: 3.5vw;
+        border-top: 1vw solid black;
+        width: 95%;
+        padding-left: 2.5vw;
+        margin-top: -20vw;
+        
+    }
+}
+
+
+
+
+ 
